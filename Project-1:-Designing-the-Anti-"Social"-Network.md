@@ -34,15 +34,23 @@ Since that meeting, we met via Google Hangouts to identify more people to interv
 
 Individually, we did our own research and discovered some surprising people to interview, including a Top Chef and a roommate who lived in a food desert.
 
-Our list of people we would love to interview:
+Here's a draft list of people we would love to interview (below) and we expanded on the stakeholder list as we learned more about the larger community.
 
-[insert list of candidates]
+![People to Interview page 1](https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft.jpg)
+
+![People to interview page 2](https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft-2.jpg)
 
 Our "working" list of interview questions:
 
-[insert list of questions]
+![Interview questions draft 1](https://github.com/dpd28/CIM643/blob/master/assets/project-one/Interview-Questions-Rough-Draft.jpg)
+
+![Interview questions draft 2](https://github.com/dpd28/CIM643/blob/master/assets/project-one/Interview-Questions-Rough-Draft-2.jpg)
+
+![Interview questions draft 3](https://github.com/dpd28/CIM643/blob/master/assets/project-one/Interview-Questions-Rough-Draft-3.jpg)
+
+**Note: We also decided that whatever solution takes shape, that we would want the solution to be applied/integrated in other cities; not just Florida. So, we opened up the list of people to interview nationally. **
 
 ### Legion Park Farmer's Market this Saturday — Field Trip!
 
-This weekend we will be heading to Legion Park Farmer's Market as a group to meet up with two people from the Urban Oasis Project — Art Friedlich, President of Urban Oasis Project and Jeannie Necessary, Board President and Food Systems Specialist, Agricultural Extension Office. We may also meet Roger Horne, a farmer who runs an urban farm and garden called Cerasee Farm.
+This weekend, we will be heading to Legion Park Farmer's Market as a group to meet up with two people from the Urban Oasis Project — **Art Friedlich**, President of [Urban Oasis Project](http://www.urbanoasisproject.org/) and **Jeannie Necessary**, Board President and Food Systems Specialist, Agricultural Extension Office. We may also meet **Roger Horne**, a farmer who runs an urban farm and garden called [Cerasee Farm](https://nationswell.com/cerasee-farm-inner-city-garden/) through a non-profit called Greenworks.
 
