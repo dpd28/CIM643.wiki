@@ -28,7 +28,7 @@ I learned about food deserts while studying clinical nutrition at the Maryland U
 
 Our team started to map out our initial list stakeholders and came up with this:
 
-[find and insert image]
+
 
 Since that meeting, we met via Google Hangouts to identify more people to interview and determine what questions to ask. We also decided to create a group of questions that we would ask each person; something that might reveal some insight we wouldn't be able to capture by asking different questions to each person.
 
