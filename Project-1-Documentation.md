@@ -22,13 +22,13 @@ We spent some time in class mapping the multitude of problems and pain points wi
 
 I learned about food deserts while studying clinical nutrition at the Maryland University for Integrative Health in a class that gave us an overview of how food and politics in communities. It was eye-opening and infuriating. Thankfully, aside from Maria, two others — Mackenzie and Laura — were also interested in tackling this problem as a team, too. 
 
-### Week Three: Stakeholder mapping and Interviews
+### Week Three: Stakeholder mapping, Interviews and Project Planning
 
 #### Identify Stakeholders
 
 Our team started to map out our initial list stakeholders and came up with this:
 
-![Stakeholder Mapping](https://github.com/dpd28/CIM643/blob/master/assets/project-one/Stakeholder_01_IMG_0864.jpg)
+<a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Stakeholder_01_IMG_0864.jpg"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Stakeholder_01_IMG_0864.jpg" width="500px"></a>
 
 Since that meeting, we met via Google Hangouts to identify more people to interview and determine what questions to ask. We also decided to create a group of questions that we would ask each person; something that might reveal some insight we wouldn't be able to capture by asking different questions to each person.
 
@@ -37,8 +37,7 @@ Individually, we did our own research and discovered some surprising people to i
 Here's a draft list of people we would love to interview (below) and we expanded on the stakeholder list as we learned more about the larger community.
 
 <a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft.jpg"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft.jpg" width="500px"></a>
-
-![People to interview page 2](https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft-2.jpg)
+<a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft-2.jpg"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft-2.jpg" width="500px"></a>
 
 After creating our draft list of people to interview, we created a draft list of questions to ask our interviewees. We also agreed to ask our interviewees a small number of the same questions to find out if there are any patterns or contradictions:
 
@@ -151,3 +150,9 @@ We have four people in our group and tasked with interviewing 3 each. We opted t
 
 This weekend, we will be heading to Legion Park Farmer's Market as a group to meet up with two people from the Urban Oasis Project — **Art Friedlich**, President of [Urban Oasis Project](http://www.urbanoasisproject.org/) and **Jeannie Necessary**, Board President and Food Systems Specialist, Agricultural Extension Office. We may also meet **Roger Horne**, a farmer who runs an urban farm and garden called [Cerasee Farm](https://nationswell.com/cerasee-farm-inner-city-garden/) through a non-profit called Greenworks.
 
+### Interviews and Summary
+
+<a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0001.JPG"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0001.JPG" width="300px"></a>
+<a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0002.JPG"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0002.JPG" width="300px"></a>
+<a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0003.JPG"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0003.JPG" width="300px"></a>
+<a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0004.JPG"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0004.JPG" width="300px"></a>
