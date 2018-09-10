@@ -36,7 +36,7 @@ Individually, we did our own research and discovered some surprising people to i
 
 Here's a draft list of people we would love to interview (below) and we expanded on the stakeholder list as we learned more about the larger community.
 
-![People to Interview page 1](https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft.jpg | width=500)
+<a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft.jpg"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft.jpg" width="500px"></a>
 
 ![People to interview page 2](https://github.com/dpd28/CIM643/blob/master/assets/project-one/People-to-Interview-Working-Draft-2.jpg)
 
