@@ -150,6 +150,9 @@ We have four people in our group and tasked with interviewing 3 each. We opted t
 
 This weekend, we will be heading to Legion Park Farmer's Market as a group to meet up with two people from the Urban Oasis Project — **Art Friedlich**, President of [Urban Oasis Project](http://www.urbanoasisproject.org/) and **Jeannie Necessary**, Board President and Food Systems Specialist, Agricultural Extension Office. We may also meet **Roger Horne**, a farmer who runs an urban farm and garden called [Cerasee Farm](https://nationswell.com/cerasee-farm-inner-city-garden/) through a non-profit called Greenworks.
 
+<a href="https://www.instagram.com/p/Bne0H5TnRbOBaEKqFdB30shvLGXG-WIFkgXps80/?taken-by=dpdavis"><img src="https://www.instagram.com/p/Bne0H5TnRbOBaEKqFdB30shvLGXG-WIFkgXps80/?taken-by=dpdavis" width="300px"></a>
+It was helpful to speak with Art, Jeannie and Roger in person and to see their stand in the farmer's market. It's a small and close knit group. We accomplished all before the rains began!
+
 ### Interviews and Summary
 
 <a href="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0001.JPG"><img src="https://github.com/dpd28/CIM643/blob/master/assets/project-one/Art_Jeannie_UrbanOasis_2018-09-10-0001.JPG" width="300px"></a>
